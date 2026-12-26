@@ -14,10 +14,6 @@ CNN classification and visual interpretation of pretrained ResNet models using P
 
 Create a Python environment, install the dependencies with `pip install -r requirements.txt`, and open `cnn_interpretability.ipynb` in Jupyter or Colab. Run cells in order. A GPU is recommended for training. MNIST downloads through torchvision. For the interpretation section, provide a suitable image named `a-cat-and-a-dog.png` (or change the path). The notebook retrieves ImageNet class names from a linked public repository.
 
-## Notes
-
-Based on a university assignment template; the original exercise prose has been condensed. The supplied example photograph is not redistributed. Dependencies reflect the original notebook, and modern package versions may require adjustments.
-
 ## Example output
 
 ![MNIST training visualization](results/mnist_training.png)
