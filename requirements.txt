@@ -1,0 +1,8 @@
+torch
+torchvision
+pytorch-ignite
+numpy
+matplotlib
+pillow
+seaborn
+jupyter
