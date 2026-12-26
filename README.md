@@ -17,5 +17,3 @@ Create a Python environment, install the dependencies with `pip install -r requi
 ## Example output
 
 ![MNIST training visualization](results/mnist_training.png)
-
-This repository documents coursework and hands-on experiments, not a peer-reviewed result or a claim of a novel method.
